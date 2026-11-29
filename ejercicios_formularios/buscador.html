@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Buscador</title>
+</head>
+<body>
+  <h1>Buscador</h1>
+
+  <form action="https://www.google.com/search" method="post">
+    <label for="q">Buscar en Google:</label>
+    <input type="search" id="q" name="q">
+    <button type="submit">Buscar</button>
+  </form>
+</body>
+</html>
+
+<!-- Respuestas 
+  2) Yo he buscado la palabra "hola"", pero con el método "POST", en la URL ya no aparece ?q=hola, la dirección
+  queda solo como https://www.google.com/search. El texto escrito ahora viaja
+  en el cuerpo de la petición y se ve en la pestaña Payload como "Form Data".
+  Google responde con un error 405 (Method Not Allowed), es decir, que el
+  método POST no es apropiado para la URL /search, y no muestra resultados.
+ 
+  3) Esto pasa porque el servidor de Google solo acepta el método GET en
+  /search. Una búsqueda solo consulta información, no modifica nada en el
+  servidor, y con GET la búsqueda tiene su propia URL, que se puede guardar,
+  compartir o recargar. POST se usa para enviar datos que cambian algo en el
+  servidor (registros, pedidos, contraseñas...), y Google no lo ha habilitado
+  para las búsquedas. -->

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <title>Encuesta de satisfacción</title>
+    </head>
+    <body>
+        <h1>Encuesta de satifacción</h1>
+        <form action="#" method="post">
+            <p>
+            <label for="curso">Curso en el que estás:</label>
+            <select id="curso" name="curso">
+                <option value="asir">ASIR</option>
+                <option value="dam">DAM</option>
+                <option value="daw">DAW</option>
+                <option value="smr">SMR</option>
+            </select>
+            </p>
+            <fieldset>
+                <legend>Módulos que más me gustan:</legend>
+                <p>
+                    <input type="checkbox" id="lnd" name="lnd" value="lnd">
+                    <label for="lenguajedemarcas">Lenguaje de marcas</label>
+                </p>
+                <p>
+                    <input type="checkbox" id="bbdd" name="bbdd" value="bbdd">
+                    <label for="bbdd">Bases de Datos</label>
+                </p>
+                <p>
+                    <input type="checkbox" id="idp" name="idp" value="idp">
+                    <label for="idp">Sistemas Operativos</label>
+                </p>
+                <p>
+                    <input type="checkbox" id="pni" name="pni" value="pni">
+                    <label for="pni">Redes</label>
+                </p>
+            </fieldset>
+                <p>
+                    <label for="valoracion">Valoración del ciclo (del 1 al 10)</label>
+                    <input type="number" id="valoracion" name="valoracion" min="1" max="10" step="1">
+                </p>
+                <p>
+                    <label for="sugerencias">Sugerencias:</label>
+                    <br>
+                    <textarea id="sugerencia" name="sugerencias" rows="5" cols="40" maxlength="300"></textarea>
+                </p>
+                <p>
+                    <button type="submit">Enviar</button>
+                    <button type="reset">Borrar</button>
+                </p>
+        </form>
+    </body>
+</html>
